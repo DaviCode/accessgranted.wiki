@@ -68,25 +68,24 @@ The buffer is finally ready for being sent, so we send it via serial as a char a
 digitalWrite(giallo, HIGH);
 `
 Last but not least, the function listen(). The listen function is called repeatedly to listen for incoming messages from the C# application (A grant or a deny code). It does nothing but turn on the green or the red led and turn off the yellow one. 
-`void listen()
-{
-       if (Serial.available()>0)
-	{
-		incomingByte = Serial.read();
-		if (incomingByte == 1) {
-			digitalWrite(giallo, LOW);
-			digitalWrite(verde, HIGH);
-			delay(1000);
-			digitalWrite(verde, LOW);
-		}
-		if (incomingByte == 2) {
-			digitalWrite(giallo, LOW);
-			digitalWrite(rosso, HIGH);
-			delay(1000);
-			digitalWrite(rosso, LOW);
+`    void listen()
+    {
+           if (Serial.available()>0)
+    	    {
+		    incomingByte = Serial.read();
+		    if (incomingByte == 1) {
+			    digitalWrite(giallo, LOW);
+			    digitalWrite(verde, HIGH);
+			    delay(1000);
+			    digitalWrite(verde, LOW);
+		    }
+		    if (incomingByte == 2) {
+			    digitalWrite(giallo, LOW);
+			    digitalWrite(rosso, HIGH);
+			    delay(1000);
+			    digitalWrite(rosso, LOW);
 
-		}
+		    }
 
-	}
-}
-`
+	    }
+    }`
