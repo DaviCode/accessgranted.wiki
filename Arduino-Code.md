@@ -10,7 +10,7 @@ By default, the PN532 waits forever to a tag to enter its field, so we need to s
 Then the three leds are initialized as output via the pinMode method.
 The other methods are some default configuration methods that the PN532 needs for running.
 
-` void setup(void) {
+    ` void setup(void) {
 
 	Wire.begin();                        
 	Serial.begin(19200);
