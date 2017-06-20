@@ -1,6 +1,8 @@
 I’d like to discuss some of the code I used in the program, just to have a more clear idea of how the code works.
+
 Declaration of the RTS and NFC variables which implement the methods each of them needs to gather information from devices
-`TC_DS1307 RTC;
+`
+TC_DS1307 RTC;
 Adafruit_PN532 nfc(IRQ, RESET);
 `
 In the setup function, we run the code we want to be executed once, usually for initializing variables and instances. As we can see we have serial.begin() which starts the serial connection at 19200 baudrate and the nfc.begin() starting the nfc connection.
@@ -8,7 +10,8 @@ By default, the PN532 waits forever to a tag to enter its field, so we need to s
 Then the three leds are initialized as output via the pinMode method.
 The other methods are some default configuration methods that the PN532 needs for running.
 
-`void setup(void) {
+`
+        void setup(void) {
 
 	Wire.begin();                        
 	Serial.begin(19200);
@@ -24,7 +27,7 @@ The other methods are some default configuration methods that the PN532 needs fo
 
 	nfc.SAMConfig();
 	//setDateTime();
-}
+        }
 `
 This is the snippet that creates the buffer which will be sent via serial to the listening 
 C# application.
