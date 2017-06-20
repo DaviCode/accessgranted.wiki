@@ -34,7 +34,7 @@ As we can see we put together lots of information, such as time,date,gate id, an
 All of this is wrapped on an if-clause checking if the id we just received is the same as the old one, preventing this code from execution in case that is true.
 We have a global String variable “memoria” with the tag id, refreshed each time.
 
-`                       data_ = (String)now.year();
+                     `  data_ = (String)now.year();
 			data_ += "/";
 			app = (String)now.month();
 			data_ += app;
@@ -57,7 +57,9 @@ We have a global String variable “memoria” with the tag id, refreshed each t
 			package += data_;
 			package += "!";
 			package.toCharArray(invio, 50);
-`
+
+
+
 The buffer is finally ready for being sent, so we send it via serial as a char array
 `for (int i = 0; i < package.length(); i++)         //trasmetto il pacchetto con il seriale
 {
