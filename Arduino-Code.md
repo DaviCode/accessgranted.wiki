@@ -20,7 +20,7 @@ The other methods are some default configuration methods that the PN532 needs fo
 	pinMode(giallo, OUTPUT);
 	pinMode(verde, OUTPUT);
 	pinMode(rosso, OUTPUT);
-uint32_t versiondata =     nfc.getFirmwareVersion();
+        uint32_t versiondata = nfc.getFirmwareVersion();
 
 	nfc.SAMConfig();
 	//setDateTime();
